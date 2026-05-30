@@ -256,14 +256,12 @@ sea un recordatorio tangible de <b>disfrutar</b> el instante."
       </div>
     </section>
 
+     // formulario seguro para evitar inyecciones de código malicioso, se asigna el valor directamente al campo del formulario sin interpretar ningún código HTML o JavaScript que pueda estar incluido en la URL. Esto garantiza que el sitio web sea seguro contra ataques de inyección de código a través de la URL.
     <section class="section" id="contacto">
-
       <form id="formulario-venta">
     <label for="obra-seleccionada">Obra seleccionada:</label>
     <input type="text" id="obra-seleccionada" name="obra_interes" readonly>
-
     </form>
-
 <script>
     // Iniciar la lógica solo cuando el "cuerpo" (DOM) de la página esté completamente construido
     document.addEventListener('DOMContentLoaded', () => {
